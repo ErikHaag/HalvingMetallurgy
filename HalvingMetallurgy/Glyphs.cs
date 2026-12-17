@@ -259,7 +259,7 @@ public static class Glyphs
         QApi.BindGlyphCycle(Shearing, new PartCycleDelegate(PartCycleDelegate.PartCycleExecutionType.Normal, ShearingBehavior));
         QApi.BindGlyphCycle(Osmosis, new PartCycleDelegate(PartCycleDelegate.PartCycleExecutionType.Normal, OsmosisBehavior));
 
-        LApi.AddHandler(PartTypes.projectionGlyph.Id, HalvingMetallurgy.Instance.GetIdentifier("soria_handler"), ProjectionSoriaBehavior);
+        LApi.AddHandler(PartTypes.projectionGlyph.Id, HalvingMetallurgy.Instance.GetIdentifier("soria_handler"), ProjectionSoriaBehavior, false);
     }
 
     private static void ExtraBehavior(Sim sim, CycleEvent.CycleEventExecutionType executionType)

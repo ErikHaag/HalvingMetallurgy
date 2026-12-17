@@ -1,6 +1,6 @@
 ﻿{
     "mod_id": "halving_metallurgy",
-    "version": "6.0.1",
+    "version": "6.0.2",
     "mod_page_url": "https://github.com/ErikHaag/HalvingMetallurgy",
     "dll": "HalvingMetallurgy.dll",
     "authors": [
@@ -11,7 +11,7 @@
     "dependencies": {
         "quintessential_core": "[0.10.1,)",
         "quintessential_data": "[0.10.1,)",
-        "lithos": "[0.0.6,)"
+        "lithos": "[0.2.0,0.3.0)"
     },
     "conflicts": []
 }
